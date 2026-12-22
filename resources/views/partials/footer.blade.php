@@ -1,16 +1,6 @@
 <footer class="footer" id="contact">
     <div class="footer__inner">
 
-        <div class="footer__top">
-            <div>
-                <h2 class="footer__headline">Made for your style,<br>sewn with love.</h2>
-                <p class="footer__sub">Custom daster, shirts, and bed sheets made to your taste.</p>
-            </div>
-            <a href="https://wa.me/{{ config('emely.whatsapp', '6281234567890') }}" class="btn btn--gold btn--lg" target="_blank" rel="noopener">
-                <x-icon name="wa" :size="22" :stroke="1.7" /> Order via WhatsApp
-            </a>
-        </div>
-
         <hr class="footer__rule">
 
         <div class="footer__cols">
