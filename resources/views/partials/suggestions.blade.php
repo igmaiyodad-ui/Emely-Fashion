@@ -1,15 +1,12 @@
-<section class="suggestions" id="looks">
+<section class="suggestions" id="suggestions">
     <div class="container">
         <div class="section-head">
             <h2 class="section-title">
-                Suggestions for you
-                <x-icon name="heart" :size="20" :stroke="1.8" class="gold" />
+                Suggestions for you <x-icon name="heart" :size="22" :stroke="1.6" class="gold" />
             </h2>
-            <a href="#looks" class="pill-link">View all</a>
+            <a href="#catalog" class="pill-link">Lihat Semua</a>
         </div>
 
-        <div class="look-grid" id="lookGrid" data-url="{{ route('suggestions') }}" aria-live="polite">
-            @include('partials.outfit-cards', ['outfits' => $outfits])
-        </div>
+        @include('partials.outfit-cards', ['outfits' => $outfits ?? []])
     </div>
 </section>

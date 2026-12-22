@@ -9,8 +9,27 @@
             <p class="muted">Colors that suit you best</p>
 
             <div class="swatches">
-                @foreach (config('emely.palette') as $color)
-                    <button type="button" class="swatch" style="--c: {{ $color[0] }}" data-hex="{{ $color[0] }}" title="{{ $color[1] }} {{ $color[0] }}" aria-label="{{ $color[1] }} {{ $color[0] }}"></button>
+                @foreach (config('emely.palette', [
+                    ['name' => 'Warm Sand',    'hex' => '#F6EFE6'],
+                    ['name' => 'Mustard Gold', 'hex' => '#C99A3B'],
+                    ['name' => 'Terracotta',   'hex' => '#B87D6A'],
+                    ['name' => 'Warm Taupe',   'hex' => '#9E8E7E'],
+                    ['name' => 'Sage Olive',   'hex' => '#6E7F6B'],
+                    ['name' => 'Slate Blue',   'hex' => '#6F8291'],
+                    ['name' => 'Obsidian',     'hex' => '#1C1B1A'],
+                ]) as $color)
+                    @php
+                        $hex  = $color['hex'] ?? $color[0] ?? '#F6EFE6';
+                        $name = $color['name'] ?? $color[1] ?? 'Color';
+                    @endphp
+                    <button
+                        type="button"
+                        class="swatch"
+                        style="--c: {{ $hex }}"
+                        data-hex="{{ $hex }}"
+                        title="{{ $name }} {{ $hex }}"
+                        aria-label="{{ $name }} {{ $hex }}"
+                    ></button>
                 @endforeach
             </div>
 
@@ -31,8 +50,11 @@
             </div>
 
             <div class="promo-card__art">
-                @if (config('emely.promo_image'))
-                    <img src="{{ asset('images/'.config('emely.promo_image')) }}" alt="Wardrobe">
+                @php
+                    $promoImage = config('emely.promo_image', 'Pakaian (4).jpeg');
+                @endphp
+                @if (! empty($promoImage))
+                    <img src="{{ asset('images/' . $promoImage) }}" alt="Wardrobe" loading="lazy">
                 @else
                     @include('partials.promo-illustration')
                 @endif

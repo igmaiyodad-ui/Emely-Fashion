@@ -1,15 +1,20 @@
 <header class="navbar" id="top">
     <div class="navbar__inner">
-        <a href="{{ url('/') }}" class="brand" aria-label="{{ config('emely.brand') }}">
+        <a href="{{ url('/') }}" class="brand" aria-label="{{ config('emely.brand.name', 'Emely Fashion') }}">
             <span class="brand__row">
-                <span class="brand__name">{{ config('emely.brand') }}</span>
+                <span class="brand__name">{{ config('emely.brand.name', 'Emely Fashion') }}</span>
                 <x-icon name="heart" :size="22" :stroke="1.8" class="brand__heart" />
             </span>
-            <span class="brand__tag">{{ config('emely.tagline') }}</span>
+            <span class="brand__tag">{{ config('emely.brand.tagline', 'Curated looks matched to your day & weather.') }}</span>
         </a>
 
         <nav class="nav" id="nav" aria-label="Main navigation">
-            @foreach (config('emely.nav') as $i => $item)
+            @foreach (config('emely.nav', [
+                ['label' => 'Home', 'href' => '#top'],
+                ['label' => 'Suggestions', 'href' => '#suggestions'],
+                ['label' => 'Shop', 'href' => '#shop'],
+                ['label' => 'Palette', 'href' => '#palette'],
+            ]) as $i => $item)
                 <a href="{{ $item['href'] }}" class="nav__link {{ $i === 0 ? 'is-active' : '' }}">{{ $item['label'] }}</a>
             @endforeach
         </nav>

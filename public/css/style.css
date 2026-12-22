@@ -1,7 +1,7 @@
 /* ==========================================================================
    Emely Fashion – landing page styles
    Palette: ivory, charcoal, antique gold (+ dusty rose accents)
-   Designed at 1440px wide; responsive below 1100px / 700px.
+   Designed at 1440px wide; responsive below 1100px / 640px.
    ========================================================================== */
 
 :root {
@@ -64,6 +64,7 @@ button { font-family: inherit; color: inherit; }
 .btn--lg { padding: 20px 36px; font-size: 18px; }
 .btn--sm { padding: 16px 26px; font-size: 15px; gap: 10px; }
 .btn--block { width: 100%; padding: 19px 0; font-size: 17px; gap: 10px; }
+.btn--order { width: 100%; margin-top: auto; padding: 13px 18px; font-size: 14px; }
 
 .pill-link {
     display: inline-flex; align-items: center; gap: 10px;
@@ -161,10 +162,38 @@ button { font-family: inherit; color: inherit; }
 .input-pill input { border: 0; outline: 0; background: transparent; font: 400 15px var(--sans); width: 100%; min-width: 0; }
 .input-pill input::placeholder { color: #A69EA0; }
 
-/* ---------- Suggestions ---------- */
+/* ---------- Suggestions & Catalog Grid ---------- */
 .suggestions { padding-top: 80px; }
+.catalog-section { padding: 56px 0 24px; }
 .section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 26px; }
 .section-title { font: 500 36px/1.1 var(--serif); display: flex; align-items: center; gap: 10px; }
+
+.suggestions-section {
+    max-width: 1440px;
+    margin: 3rem auto;
+    padding: 0 72px;
+}
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.section-header h2 {
+    font-family: var(--serif);
+    font-size: 36px;
+    color: var(--ink);
+    font-weight: 500;
+}
+.view-all {
+    font-size: 14px;
+    color: var(--gray);
+    text-decoration: none;
+    border-bottom: 1px solid #C9BFB5;
+    padding-bottom: 2px;
+    transition: color .2s, border-color .2s;
+}
+.view-all:hover { color: var(--gold-text); border-color: var(--gold); }
 
 .look-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; transition: opacity .2s; }
 .look-grid.is-loading { opacity: .45; pointer-events: none; }
@@ -197,75 +226,34 @@ button { font-family: inherit; color: inherit; }
 .tag--violet { background: #F0E8FC; color: #8C66CC; }
 .tag--sage   { background: #E7EEDF; color: #5F7F58; }
 
-/* outfit illustration colors (set inline per outfit as CSS variables) */
-.o-top     { fill: var(--top); }
-.o-bottom  { fill: var(--bottom); }
-.o-band    { fill: var(--band); }
-.o-inner   { fill: var(--inner); }
-.o-bag     { fill: var(--bag); }
-.o-handle  { fill: none; stroke: var(--bag); stroke-width: 5; opacity: .85; }
-.o-shoe    { fill: var(--shoe); }
-.o-sneaker { fill: #fff; stroke: #E2E2E2; stroke-width: 2; }
-.o-outline { stroke: #ECECEC; stroke-width: 2; }
-
-/* ---------- Updated Suggestions Cards (Figma Photo Layout) ---------- */
-.suggestions-section {
-    max-width: 1440px;
-    margin: 3rem auto;
-    padding: 0 72px;
-}
-
-.section-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 1.5rem;
-}
-
-.section-header h2 {
-    font-family: var(--serif);
-    font-size: 36px;
-    color: var(--ink);
-    font-weight: 500;
-}
-
-.view-all {
-    font-size: 14px;
-    color: var(--gray);
-    text-decoration: none;
-    border-bottom: 1px solid #C9BFB5;
-    padding-bottom: 2px;
-    transition: color .2s, border-color .2s;
-}
-.view-all:hover {
-    color: var(--gold-text);
-    border-color: var(--gold);
-}
-
 .outfit-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 24px;
+    width: 100%;
 }
 
 .outfit-card {
+    display: flex;
+    flex-direction: column;
     background: #fff;
     border: 1px solid var(--line);
-    border-radius: 28px;
+    border-radius: 24px;
     padding: 14px;
-    box-shadow: 0 8px 24px rgba(43, 38, 35, .04);
-    transition: transform .25s ease, box-shadow .25s ease;
+    box-shadow: 0 10px 28px rgba(43, 38, 35, .05);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
 }
 
 .outfit-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 16px 34px rgba(115, 90, 38, .12);
+    transform: translateY(-5px);
+    border-color: #E3D3B3;
+    box-shadow: 0 18px 36px rgba(115, 90, 38, .12);
 }
 
 .outfit-image-wrapper {
     position: relative;
     background: #F4ECE1;
-    border-radius: 18px;
+    border-radius: 16px;
     overflow: hidden;
     aspect-ratio: 3 / 4;
     margin-bottom: 14px;
@@ -277,6 +265,11 @@ button { font-family: inherit; color: inherit; }
     object-fit: cover;
     object-position: center top;
     display: block;
+    transition: transform .45s ease;
+}
+
+.outfit-card:hover .outfit-photo {
+    transform: scale(1.04);
 }
 
 .temp-badge {
@@ -293,19 +286,39 @@ button { font-family: inherit; color: inherit; }
     z-index: 2;
 }
 
+.outfit-meta {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 6px;
+    padding: 0 4px 2px;
+}
+
 .outfit-meta h3 {
-    font-size: 18px;
-    font-weight: 500;
+    font-size: 17px;
+    font-weight: 600;
     color: var(--ink);
-    margin-bottom: 8px;
-    padding: 0 4px;
+    margin: 0;
+}
+
+.outfit-subtitle {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.35;
+}
+
+.outfit-price {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--gold-text);
+    margin-top: 2px;
 }
 
 .outfit-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
-    padding: 0 4px 4px;
+    gap: 6px;
+    margin: 4px 0 10px;
 }
 
 .outfit-tags .tag {
@@ -315,6 +328,17 @@ button { font-family: inherit; color: inherit; }
     background: #F7F0E6;
     color: #6B5E54;
 }
+
+/* outfit illustration colors (set inline per outfit as CSS variables) */
+.o-top     { fill: var(--top); }
+.o-bottom  { fill: var(--bottom); }
+.o-band    { fill: var(--band); }
+.o-inner   { fill: var(--inner); }
+.o-bag     { fill: var(--bag); }
+.o-handle  { fill: none; stroke: var(--bag); stroke-width: 5; opacity: .85; }
+.o-shoe    { fill: var(--shoe); }
+.o-sneaker { fill: #fff; stroke: #E2E2E2; stroke-width: 2; }
+.o-outline { stroke: #ECECEC; stroke-width: 2; }
 
 /* ---------- Palette + promo ---------- */
 .palette-promo { padding-top: 44px; }
@@ -434,6 +458,128 @@ button { font-family: inherit; color: inherit; }
 .banner__art svg, .banner__art img { width: 100%; height: auto; display: block; }
 .banner__art img { border-radius: 18px 18px 0 0; }
 
+/* ---------- Order Modal (WhatsApp Checkout) ---------- */
+.order-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.order-modal.is-open { display: flex; }
+
+.order-modal__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(27, 23, 25, .55);
+    backdrop-filter: blur(4px);
+}
+
+.order-modal__box {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 480px;
+    max-height: 92vh;
+    overflow-y: auto;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .25);
+}
+
+.order-modal__close {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: #fff;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.order-modal__product {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--line);
+}
+
+.order-modal__product img {
+    width: 72px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #F4ECE1;
+    flex: none;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.order-form__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.order-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #E3DDD4;
+    border-radius: 12px;
+    background: #fff;
+    font: 400 14px var(--sans);
+    color: var(--ink);
+    outline: none;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(184, 146, 72, .15);
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--panel);
+    padding: 14px 16px;
+    border-radius: 14px;
+    margin: 4px 0 6px;
+    font-size: 14px;
+}
+
+.order-total strong {
+    font-size: 18px;
+    color: var(--ink);
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1280px) {
     .nav { gap: 28px; }
@@ -472,6 +618,11 @@ button { font-family: inherit; color: inherit; }
     .footer__inner { padding: 56px 32px 32px; }
     .footer__top { flex-direction: column; align-items: flex-start; }
     .footer__cols { grid-template-columns: 1fr 1fr; }
+
+    .cat-strip { padding: 20px 28px; justify-content: flex-start; gap: 28px; }
+    .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .banners__grid { grid-template-columns: 1fr; }
+    .shop__title { font-size: 40px; }
 }
 
 @media (max-width: 640px) {
@@ -490,21 +641,7 @@ button { font-family: inherit; color: inherit; }
     .cta__banner h2, .footer__headline { font-size: 34px; }
     .footer__cols { grid-template-columns: 1fr; }
     .footer__bottom { flex-direction: column; align-items: flex-start; }
-}
 
-@media (prefers-reduced-motion: reduce) {
-    * { transition: none !important; scroll-behavior: auto !important; }
-}
-
-/* Shop section – responsive additions */
-@media (max-width: 1100px) {
-    .cat-strip { padding: 20px 28px; justify-content: flex-start; gap: 28px; }
-    .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .banners__grid { grid-template-columns: 1fr; }
-    .shop__title { font-size: 40px; }
-}
-
-@media (max-width: 640px) {
     .shop { padding-top: 56px; }
     .shop__head { flex-direction: column; align-items: flex-start; margin-top: 40px; }
     .collection-grid { gap: 12px; }
@@ -513,4 +650,9 @@ button { font-family: inherit; color: inherit; }
     .banner { padding: 32px 0 0 28px; min-height: 260px; }
     .banner__title { font-size: 34px; }
     .banner__art { width: 42%; margin-right: 8px; }
+    .order-form__row { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
 }

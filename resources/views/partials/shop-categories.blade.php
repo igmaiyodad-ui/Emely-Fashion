@@ -12,17 +12,22 @@
         </div>
 
         <div class="collection-grid">
-            @foreach (config('emely.collections') as $collection)
+            @foreach (config('emely.collections', [
+                ['key' => 'ethnic',  'title' => 'Ethnic & Batik', 'image' => 'Pakaian (4).jpeg',     'bg' => '#F4ECE1'],
+                ['key' => 'dresses', 'title' => 'Daily Dresses',  'image' => 'Pakaian (2).jpeg',     'bg' => '#F4ECE1'],
+                ['key' => 'floral',  'title' => 'Printed Looks',  'image' => 'Pakaian (5).jpeg',     'bg' => '#F4ECE1'],
+                ['key' => 'bottoms', 'title' => 'Casual Bottoms', 'image' => 'Celana Panjang.jpeg',  'bg' => '#F4ECE1'],
+            ]) as $collection)
                 <a href="#shop" class="collection">
-                    <div class="collection__art" style="background: {{ $collection['bg'] }}">
+                    <div class="collection__art" style="background: {{ $collection['bg'] ?? '#F4ECE1' }}">
                         @if (! empty($collection['image']))
-                            <img src="{{ asset('images/'.$collection['image']) }}" alt="{{ $collection['title'] }}">
+                            <img src="{{ asset('images/' . $collection['image']) }}" alt="{{ $collection['title'] ?? '' }}" loading="lazy">
                         @else
-                            @include('partials.collection-art', ['key' => $collection['key']])
+                            @include('partials.collection-art', ['key' => $collection['key'] ?? ''])
                         @endif
                     </div>
                     <div class="collection__text">
-                        <h3>{{ $collection['title'] }}</h3>
+                        <h3>{{ $collection['title'] ?? '' }}</h3>
                         <span>Explore Now <x-icon name="arrow" :size="16" :stroke="1.8" /></span>
                     </div>
                 </a>
