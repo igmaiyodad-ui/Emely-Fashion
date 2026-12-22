@@ -37,7 +37,7 @@
             <div class="footer__col">
                 <h4>Contact</h4>
                 <ul class="contact-list">
-                    <li><x-icon name="pin" :size="18" :stroke="1.6" /> {{ config('emely.city', 'Indonesia') }}</li>
+                    <li><x-icon name="pin" :size="18" :stroke="1.6" /> {{ config('emely.city', 'Indonesia, Depok GDC Sektor Gardenia') }}</li>
                     <li><x-icon name="phone" :size="18" :stroke="1.6" /> {{ config('emely.phone', '+62 812-3456-7890') }}</li>
                     <li><x-icon name="insta" :size="18" :stroke="1.6" /> {{ '@'.config('emely.instagram', 'duniaemely') }}</li>
                 </ul>

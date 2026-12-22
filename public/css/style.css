@@ -1076,3 +1076,7 @@ button { font-family: inherit; color: inherit; }
         object-position: center 22%;
     }
 }
+
+.portfolio-card__head .eyebrow { margin-bottom: 6px; }
+.portfolio-card__head .muted { margin-top: 6px; }
+.promo-card__text .eyebrow { margin-bottom: 4px; }
