@@ -1,65 +1,81 @@
-<section class="palette-promo">
-    <div class="container palette-promo__grid">
+<section class="palette-promo" id="palette">
+    <div class="container">
+        <div class="palette-promo__grid">
+            <!-- Kiri: Portofolio & Sertifikasi -->
+            <div class="portfolio-card">
+                <div class="portfolio-card__head">
+                    <div>
+                        <p class="eyebrow" style="margin-bottom: 6px;">Kredibilitas &amp; Karya</p>
+                        <h2 class="palette-card__title">Portofolio &amp; Sertifikasi</h2>
+                        <p class="muted" style="margin-top: 6px;">
+                            Bukti kualitas jahitan rapi, pola presisi, dan kepercayaan pelanggan Emely Fashion.
+                        </p>
+                    </div>
+                </div>
 
-        <div class="palette-card" id="palette">
-            <h2 class="palette-card__title">
-                Your color palette
-                <x-icon name="palette" :size="22" :stroke="1.5" class="gold" />
-            </h2>
-            <p class="muted">Colors that suit you best</p>
+                <div class="portfolio-grid">
+                    <!-- Item 1: Sertifikat -->
+                    <article class="porto-item">
+                        <div class="porto-item__badge">Sertifikat</div>
+                        <div class="porto-item__icon">
+                            <x-icon name="sparkle" :size="20" :stroke="1.6" />
+                        </div>
+                        <h3>Sertifikasi Tata Busana</h3>
+                        <p>Terlatih dalam teknik pecah pola, jahit halus, dan finishing butik standar profesional.</p>
+                    </article>
 
-            <div class="swatches">
-                @foreach (config('emely.palette', [
-                    ['name' => 'Warm Sand',    'hex' => '#F6EFE6'],
-                    ['name' => 'Mustard Gold', 'hex' => '#C99A3B'],
-                    ['name' => 'Terracotta',   'hex' => '#B87D6A'],
-                    ['name' => 'Warm Taupe',   'hex' => '#9E8E7E'],
-                    ['name' => 'Sage Olive',   'hex' => '#6E7F6B'],
-                    ['name' => 'Slate Blue',   'hex' => '#6F8291'],
-                    ['name' => 'Obsidian',     'hex' => '#1C1B1A'],
-                ]) as $color)
-                    @php
-                        $hex  = $color['hex'] ?? $color[0] ?? '#F6EFE6';
-                        $name = $color['name'] ?? $color[1] ?? 'Color';
-                    @endphp
-                    <button
-                        type="button"
-                        class="swatch"
-                        style="--c: {{ $hex }}"
-                        data-hex="{{ $hex }}"
-                        title="{{ $name }} {{ $hex }}"
-                        aria-label="{{ $name }} {{ $hex }}"
-                    ></button>
-                @endforeach
+                    <!-- Item 2: Hasil Karya -->
+                    <article class="porto-item">
+                        <div class="porto-item__badge">Karya</div>
+                        <div class="porto-item__icon">
+                            <x-icon name="hanger" :size="20" :stroke="1.6" />
+                        </div>
+                        <h3>500+ Pakaian Custom</h3>
+                        <p>Daster, tunik, blus, outer, hingga dress keluarga yang dijahit pas sesuai ukuran tubuh.</p>
+                    </article>
+
+                    <!-- Item 3: Sprei -->
+                    <article class="porto-item">
+                        <div class="porto-item__badge">Home Living</div>
+                        <div class="porto-item__icon">
+                            <x-icon name="heart" :size="20" :stroke="1.6" />
+                        </div>
+                        <h3>Sprei &amp; Bed Sheet Custom</h3>
+                        <p>Ukuran kasur bebas request (120–200 cm) dengan karet keliling kuat dan bahan adem.</p>
+                    </article>
+
+                    <!-- Item 4: Kualitas -->
+                    <article class="porto-item">
+                        <div class="porto-item__badge">Kualitas</div>
+                        <div class="porto-item__icon">
+                            <x-icon name="check" :size="20" :stroke="1.8" />
+                        </div>
+                        <h3>Kontrol Kualitas Ketat</h3>
+                        <p>Setiap pesanan dicek kerapian jahitan dan kesesuaian motif sebelum dikirim ke pelanggan.</p>
+                    </article>
+                </div>
             </div>
 
-            <div class="palette-card__foot">
-                <button type="button" class="pill-link pill-link--icon">
-                    <x-icon name="pencil" :size="17" :stroke="1.6" /> Edit palette
-                </button>
+            <!-- Kanan: Highlight Karya Unggulan -->
+            <div class="promo-card portfolio-highlight">
+                <div class="promo-card__text">
+                    <p class="eyebrow" style="margin-bottom: 4px;">Highlight Karya</p>
+                    <h2 class="promo-card__title">Dijahit dengan teliti, pas di badan</h2>
+                    <p class="promo-card__copy">
+                        Punya foto model impian atau kain sendiri? Kami bantu wujudkan menjadi pakaian yang nyaman dipakai sehari-hari maupun acara spesial.
+                    </p>
+                    <a href="#catalog" class="btn btn--dark btn--sm">
+                        Lihat Katalog
+                    </a>
+                </div>
+                <div class="promo-card__art">
+                    <img
+                        src="{{ asset('images/Pakaian (4).jpeg') }}"
+                        alt="Outer batik panjang karya Emely Fashion"
+                        loading="lazy"
+                    >
+                </div>
             </div>
         </div>
-
-        <div class="promo-card" id="wardrobe">
-            <div class="promo-card__text">
-                <h2 class="promo-card__title">Build your looks<br>with what you already have!</h2>
-                <p class="promo-card__copy">Add your pieces and create<br>amazing combinations.</p>
-                <a href="#wardrobe" class="btn btn--dark btn--sm">
-                    Go to my wardrobe <x-icon name="hanger" :size="20" />
-                </a>
-            </div>
-
-            <div class="promo-card__art">
-                @php
-                    $promoImage = config('emely.promo_image', 'Pakaian (4).jpeg');
-                @endphp
-                @if (! empty($promoImage))
-                    <img src="{{ asset('images/' . $promoImage) }}" alt="Wardrobe" loading="lazy">
-                @else
-                    @include('partials.promo-illustration')
-                @endif
-            </div>
-        </div>
-
     </div>
 </section>

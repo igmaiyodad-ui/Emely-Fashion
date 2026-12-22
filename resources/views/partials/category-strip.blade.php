@@ -8,6 +8,7 @@
         ['key' => 'brokat',  'label' => 'Ethnic',     'image' => 'Pakaian (6).jpeg'],
         ['key' => 'pants',   'label' => 'Long Pants', 'image' => 'Celana Panjang.jpeg'],
         ['key' => 'shorts',  'label' => 'Shorts',     'image' => 'Celana Pendek.jpeg'],
+        ['key' => 'sprei', 'label' => 'Bed Sheets', 'image' => 'Sprei.jpeg'],   
         ['key' => 'sale',    'label' => 'Sale',       'image' => null],
     ]) as $cat)
         <a href="#shop" class="cat-chip {{ ($cat['key'] ?? '') === 'sale' ? 'cat-chip--sale' : '' }}">

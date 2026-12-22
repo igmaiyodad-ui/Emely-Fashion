@@ -6,21 +6,19 @@
                 live <span class="accent">your day!</span>
             </h1>
             <p class="hero__text">
-                Enter the temperature and discover<br>
-                perfect look suggestions for you<br>
-                to shine on any occasion.
+                Temukan koleksi fashion &amp; sprei custom yang dijahit rapi sesuai selera, motif pilihan, dan ukuran tubuhmu.
             </p>
-            <a href="#weather" class="btn btn--dark btn--lg">
-                <x-icon name="hanger" :size="24" /> Get started
+            <a href="#custom-request" class="btn btn--dark btn--lg">
+                <x-icon name="hanger" :size="20" :stroke="1.8" /> Get started
             </a>
         </div>
     </div>
 
-    <div class="hero__art">
-        @if (config('emely.hero_image'))
-            <img src="{{ asset('images/'.config('emely.hero_image')) }}" alt="Clothes rack with a curated wardrobe">
-        @else
-            @include('partials.hero-illustration')
-        @endif
+    <div class="hero__art hero__art--photo" aria-hidden="true">
+        <img
+            src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=85"
+            alt="Koleksi butik aesthetic Emely Fashion bernuansa beige dan cream"
+            loading="eager"
+        >
     </div>
 </section>

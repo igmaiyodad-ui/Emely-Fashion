@@ -1,31 +1,44 @@
-<header class="navbar" id="top">
+<!-- Announcement Bar -->
+<div class="topbar">
+    <div class="topbar__inner">
+        <span>✨ Made-to-Order &bull; Bebas request model, motif kain, dan ukuran custom</span>
+        <a href="#custom-request" class="topbar__link">Konsultasi Gratis &rarr;</a>
+    </div>
+</div>
+
+<!-- Main Header / Navbar -->
+<header class="navbar" id="navbar">
     <div class="navbar__inner">
-        <a href="{{ url('/') }}" class="brand" aria-label="{{ config('emely.brand.name', 'Emely Fashion') }}">
-            <span class="brand__row">
-                <span class="brand__name">{{ config('emely.brand.name', 'Emely Fashion') }}</span>
-                <x-icon name="heart" :size="22" :stroke="1.8" class="brand__heart" />
-            </span>
-            <span class="brand__tag">{{ config('emely.brand.tagline', 'Curated looks matched to your day & weather.') }}</span>
+        <a href="#home" class="brand">
+            <div class="brand__row">
+                <span class="brand__name">Emely Fashion</span>
+                <x-icon name="heart" :size="18" :stroke="1.6" class="brand__heart" />
+            </div>
+            <span class="brand__tag">Custom Fashion &amp; Sprei Made-to-Order</span>
         </a>
 
-        <nav class="nav" id="nav" aria-label="Main navigation">
-            @foreach (config('emely.nav', [
-                ['label' => 'Home', 'href' => '#top'],
-                ['label' => 'Suggestions', 'href' => '#suggestions'],
-                ['label' => 'Shop', 'href' => '#shop'],
-                ['label' => 'Palette', 'href' => '#palette'],
-            ]) as $i => $item)
-                <a href="{{ $item['href'] }}" class="nav__link {{ $i === 0 ? 'is-active' : '' }}">{{ $item['label'] }}</a>
-            @endforeach
+        <nav class="nav" aria-label="Navigasi utama">
+            <a href="#home" class="nav__link is-active">Home</a>
+            <a href="#custom-request" class="nav__link">Custom Request</a>
+            <a href="#shop" class="nav__link">Koleksi</a>
+            <a href="#palette" class="nav__link">Portofolio</a>
         </nav>
 
         <div class="navbar__right">
-            <button type="button" class="icon-btn" aria-label="Notifications">
-                <x-icon name="bell" :size="28" :stroke="1.5" />
-            </button>
-            <span class="avatar" aria-hidden="true"></span>
-            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-                <span></span><span></span><span></span>
+            <a
+                href="https://wa.me/{{ config('emely.whatsapp', '6281234567890') }}?text={{ urlencode('Halo Emely Fashion, saya ingin konsultasi pesanan custom.') }}"
+                target="_blank"
+                rel="noopener"
+                class="btn btn--dark btn--nav"
+            >
+                <x-icon name="wa" :size="17" :stroke="1.8" />
+                <span>Order via WA</span>
+            </a>
+
+            <button type="button" class="menu-toggle" aria-label="Buka menu navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
             </button>
         </div>
     </div>
