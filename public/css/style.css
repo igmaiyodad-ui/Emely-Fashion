@@ -173,8 +173,8 @@ button { font-family: inherit; color: inherit; }
     display: flex; flex-direction: column; gap: 14px; transition: transform .25s, box-shadow .25s;
 }
 .look-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(115, 90, 38, .12); }
-.look-card__photo { position: relative; height: 330px; border-radius: 18px; background: #FFFDFA; overflow: hidden; display: grid; place-items: center; }
-.look-card__photo img { width: 100%; height: 100%; object-fit: cover; }
+.look-card__photo { position: relative; height: 330px; border-radius: 18px; background: #F4ECE1; overflow: hidden; display: grid; place-items: center; }
+.look-card__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 .outfit-svg { width: 250px; height: 288px; margin-top: 30px; }
 
 .weather-pill {
@@ -207,6 +207,114 @@ button { font-family: inherit; color: inherit; }
 .o-shoe    { fill: var(--shoe); }
 .o-sneaker { fill: #fff; stroke: #E2E2E2; stroke-width: 2; }
 .o-outline { stroke: #ECECEC; stroke-width: 2; }
+
+/* ---------- Updated Suggestions Cards (Figma Photo Layout) ---------- */
+.suggestions-section {
+    max-width: 1440px;
+    margin: 3rem auto;
+    padding: 0 72px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+    font-family: var(--serif);
+    font-size: 36px;
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.view-all {
+    font-size: 14px;
+    color: var(--gray);
+    text-decoration: none;
+    border-bottom: 1px solid #C9BFB5;
+    padding-bottom: 2px;
+    transition: color .2s, border-color .2s;
+}
+.view-all:hover {
+    color: var(--gold-text);
+    border-color: var(--gold);
+}
+
+.outfit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.outfit-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 14px;
+    box-shadow: 0 8px 24px rgba(43, 38, 35, .04);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.outfit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(115, 90, 38, .12);
+}
+
+.outfit-image-wrapper {
+    position: relative;
+    background: #F4ECE1;
+    border-radius: 18px;
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+    margin-bottom: 14px;
+}
+
+.outfit-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.temp-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(255, 255, 255, .92);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+    z-index: 2;
+}
+
+.outfit-meta h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 8px;
+    padding: 0 4px;
+}
+
+.outfit-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0 4px 4px;
+}
+
+.outfit-tags .tag {
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #F7F0E6;
+    color: #6B5E54;
+}
 
 /* ---------- Palette + promo ---------- */
 .palette-promo { padding-top: 44px; }
@@ -336,7 +444,7 @@ button { font-family: inherit; color: inherit; }
 }
 
 @media (max-width: 1100px) {
-    .container, .navbar__inner, .hero__inner { padding-left: 32px; padding-right: 32px; }
+    .container, .navbar__inner, .hero__inner, .suggestions-section { padding-left: 32px; padding-right: 32px; }
     .menu-toggle { display: block; }
     .nav {
         position: absolute; left: 0; right: 0; top: 100%; background: var(--ivory); border-bottom: 1px solid var(--line);
@@ -355,7 +463,7 @@ button { font-family: inherit; color: inherit; }
     .weather { margin-top: -140px; }
     .weather__card { grid-template-columns: 1fr; row-gap: 28px; padding: 32px; }
     .weather__divider { width: 100%; height: 1px; }
-    .look-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .look-grid, .outfit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .palette-promo__grid { grid-template-columns: 1fr; }
     .benefits__inner { flex-wrap: wrap; }
     .benefit + .benefit { border-left: 0; padding-left: 0; }
@@ -373,7 +481,7 @@ button { font-family: inherit; color: inherit; }
     .hero__text { font-size: 17px; }
     .temp-display { font-size: 84px; }
     .temp-unit { font-size: 42px; }
-    .look-grid { grid-template-columns: 1fr; }
+    .look-grid, .outfit-grid { grid-template-columns: 1fr; }
     .palette-card { padding: 28px; }
     .swatch { width: 48px; height: 48px; }
     .promo-card { flex-direction: column; align-items: flex-start; padding: 32px; }
