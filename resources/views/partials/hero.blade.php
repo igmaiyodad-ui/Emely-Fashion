@@ -17,7 +17,7 @@
     <div class="hero__art hero__art--photo" aria-hidden="true">
         <img
             src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=85"
-            alt="Koleksi butik aesthetic Emely Fashion bernuansa beige dan cream"
+            alt=""
             loading="eager"
         >
     </div>
