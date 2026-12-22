@@ -21,7 +21,8 @@
                         <h2 class="new-arrivals-title">Pilihan Produk Lainnya</h2>
 
                         <!-- Tab Filter Berdasarkan Jenis Produk -->
-                        <div class="new-arrivals-tabs" id="catalogFilters" role="tablist" aria-label="Filter kategori produk">
+                        <div class="new-arrivals-tabs" id="catalogFilters" role="tablist"
+                            aria-label="Filter kategori produk">
                             <button type="button" class="tab-link is-active" data-filter="all">Semua</button>
                             <button type="button" class="tab-link" data-filter="Atasan">Atasan</button>
                             <button type="button" class="tab-link" data-filter="Dress">Dress</button>
@@ -33,8 +34,10 @@
                     <div class="new-arrivals-right">
                         <a href="#custom-request" class="view-all-link">Custom Order &rarr;</a>
                         <div class="catalog-nav">
-                            <button type="button" id="catalogPrevBtn" class="round-btn catalog-arrow" onclick="scrollCatalog(-1)" aria-label="Geser ke kiri">&lsaquo;</button>
-                            <button type="button" id="catalogNextBtn" class="round-btn catalog-arrow" onclick="scrollCatalog(1)" aria-label="Geser ke kanan">&rsaquo;</button>
+                            <button type="button" id="catalogPrevBtn" class="round-btn catalog-arrow"
+                                onclick="scrollCatalog(-1)" aria-label="Geser ke kiri">&lsaquo;</button>
+                            <button type="button" id="catalogNextBtn" class="round-btn catalog-arrow"
+                                onclick="scrollCatalog(1)" aria-label="Geser ke kanan">&rsaquo;</button>
                         </div>
                     </div>
                 </div>
@@ -53,91 +56,91 @@
                     // Seluruh produk sistem Pre-Order (Made-to-Order)
                     $catalogItems = [
                         [
-                            'id'       => 'celana-panjang-plaid',
-                            'name'     => 'Celana Panjang Plaid Merah',
+                            'id' => 'celana-panjang-plaid',
+                            'name' => 'Celana Panjang Plaid Merah',
                             'category' => 'Celana',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Celana Panjang.jpeg',
-                            'price'    => 145000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Celana Panjang.jpeg',
+                            'price' => 145000,
                             'swatches' => [
-                                ['label' => 'Merah Plaid',   'hex' => '#E63946', 'image' => 'images/Celana Panjang.jpeg'],
+                                ['label' => 'Merah Plaid', 'hex' => '#E63946', 'image' => 'images/Celana Panjang.jpeg'],
                                 ['label' => 'Biru Elektrik', 'hex' => '#1D4ED8', 'image' => 'images/Celana Panjang-biru.jpg'],
-                                ['label' => 'Emerald',       'hex' => '#10B981', 'image' => 'images/Celana Panjang-emerald.jpg'],
-                                ['label' => 'Ungu Cerah',    'hex' => '#8B5CF6', 'image' => 'images/Celana Panjang-ungu.jpg'],
+                                ['label' => 'Emerald', 'hex' => '#10B981', 'image' => 'images/Celana Panjang-emerald.jpg'],
+                                ['label' => 'Ungu Cerah', 'hex' => '#8B5CF6', 'image' => 'images/Celana Panjang-ungu.jpg'],
                             ],
                         ],
                         [
-                            'id'       => 'celana-pendek-etnik',
-                            'name'     => 'Celana Pendek Etnik Kuning',
+                            'id' => 'celana-pendek-etnik',
+                            'name' => 'Celana Pendek Etnik Kuning',
                             'category' => 'Celana',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Celana Pendek.jpeg',
-                            'price'    => 89000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Celana Pendek.jpeg',
+                            'price' => 89000,
                             'swatches' => [
                                 ['label' => 'Kuning Cerah', 'hex' => '#FACC15', 'image' => 'images/Celana Pendek.jpeg'],
-                                ['label' => 'Turquoise',    'hex' => '#06B6D4', 'image' => 'images/Celana Pendek-turquoise.jpg'],
-                                ['label' => 'Coral Pink',   'hex' => '#F43F5E', 'image' => 'images/Celana Pendek-coral.jpg'],
+                                ['label' => 'Turquoise', 'hex' => '#06B6D4', 'image' => 'images/Celana Pendek-turquoise.jpg'],
+                                ['label' => 'Coral Pink', 'hex' => '#F43F5E', 'image' => 'images/Celana Pendek-coral.jpg'],
                             ],
                         ],
                         [
-                            'id'       => 'dress-midi-abstrak',
-                            'name'     => 'Dress Midi Kuning Abstrak',
+                            'id' => 'dress-midi-abstrak',
+                            'name' => 'Dress Midi Kuning Abstrak',
                             'category' => 'Dress',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Pakaian (2).jpeg',
-                            'price'    => 185000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Pakaian (2).jpeg',
+                            'price' => 185000,
                             'swatches' => [
                                 ['label' => 'Kuning Cerah', 'hex' => '#EAB308', 'image' => 'images/Pakaian (2).jpeg'],
                                 ['label' => 'Pink Fuchsia', 'hex' => '#EC4899', 'image' => 'images/Pakaian (2)-pink.jpg'],
-                                ['label' => 'Biru Langit',  'hex' => '#0EA5E9', 'image' => 'images/Pakaian (2)-biru.jpg'],
+                                ['label' => 'Biru Langit', 'hex' => '#0EA5E9', 'image' => 'images/Pakaian (2)-biru.jpg'],
                             ],
                         ],
                         [
-                            'id'       => 'dress-hitam-floral',
-                            'name'     => 'Dress Hitam Floral Pastel',
+                            'id' => 'dress-hitam-floral',
+                            'name' => 'Dress Hitam Floral Pastel',
                             'category' => 'Dress',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Pakaian (5).jpeg',
-                            'price'    => 175000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Pakaian (5).jpeg',
+                            'price' => 175000,
                             'swatches' => [
                                 ['label' => 'Hitam Floral', 'hex' => '#1F1B1D', 'image' => 'images/Pakaian (5).jpeg'],
-                                ['label' => 'Merah Coral',  'hex' => '#F97316', 'image' => 'images/Pakaian (5)-coral.jpg'],
-                                ['label' => 'Biru Royal',   'hex' => '#3B82F6', 'image' => 'images/Pakaian (5)-biru.jpg'],
+                                ['label' => 'Merah Coral', 'hex' => '#F97316', 'image' => 'images/Pakaian (5)-coral.jpg'],
+                                ['label' => 'Biru Royal', 'hex' => '#3B82F6', 'image' => 'images/Pakaian (5)-biru.jpg'],
                             ],
                         ],
                         [
-                            'id'       => 'blus-garis-pastel',
-                            'name'     => 'Blus Garis Pink Pastel',
+                            'id' => 'blus-garis-pastel',
+                            'name' => 'Blus Garis Pink Pastel',
                             'category' => 'Atasan',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Pakaian (1).jpeg',
-                            'price'    => 155000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Pakaian (1).jpeg',
+                            'price' => 155000,
                             'swatches' => [
                                 ['label' => 'Pink Pastel', 'hex' => '#F472B6', 'image' => 'images/Pakaian (1).jpeg'],
-                                ['label' => 'Mint Segar',  'hex' => '#34D399', 'image' => 'images/Pakaian (1)-mint.jpg'],
-                                ['label' => 'Lavender',    'hex' => '#A78BFA', 'image' => 'images/Pakaian (1)-lavender.jpg'],
+                                ['label' => 'Mint Segar', 'hex' => '#34D399', 'image' => 'images/Pakaian (1)-mint.jpg'],
+                                ['label' => 'Lavender', 'hex' => '#A78BFA', 'image' => 'images/Pakaian (1)-lavender.jpg'],
                             ],
                         ],
                         [
-                            'id'       => 'tunik-biru-daun',
-                            'name'     => 'Tunik Biru Motif Daun',
+                            'id' => 'tunik-biru-daun',
+                            'name' => 'Tunik Biru Motif Daun',
                             'category' => 'Atasan',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Pakaian (3).jpeg',
-                            'price'    => 165000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Pakaian (3).jpeg',
+                            'price' => 165000,
                             'swatches' => [
                                 ['label' => 'Biru Langit', 'hex' => '#38BDF8', 'image' => 'images/Pakaian (3).jpeg'],
                                 ['label' => 'Peach Cerah', 'hex' => '#FB923C', 'image' => 'images/Pakaian (3)-peach.jpg'],
-                                ['label' => 'Pink Rose',   'hex' => '#F43F5E', 'image' => 'images/Pakaian (3)-pink.jpg'],
+                                ['label' => 'Pink Rose', 'hex' => '#F43F5E', 'image' => 'images/Pakaian (3)-pink.jpg'],
                             ],
                         ],
                         [
-                            'id'       => 'outer-batik-parang',
-                            'name'     => 'Outer Panjang Batik Parang',
+                            'id' => 'outer-batik-parang',
+                            'name' => 'Outer Panjang Batik Parang',
                             'category' => 'Atasan',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Pakaian (4).jpeg',
-                            'price'    => 210000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Pakaian (4).jpeg',
+                            'price' => 210000,
                             'swatches' => [
                                 ['label' => 'Hitam Krem', 'hex' => '#2F2C2A', 'image' => 'images/Pakaian (4).jpeg'],
                                 ['label' => 'Emas Cerah', 'hex' => '#F59E0B', 'image' => 'images/Pakaian (4)-emas.jpg'],
@@ -145,30 +148,30 @@
                             ],
                         ],
                         [
-                            'id'       => 'tunik-brokat-zamrud',
-                            'name'     => 'Tunik Brokat Hijau Zamrud',
+                            'id' => 'tunik-brokat-zamrud',
+                            'name' => 'Tunik Brokat Hijau Zamrud',
                             'category' => 'Atasan',
-                            'status'   => 'Pre-Order',
-                            'image'    => 'images/Pakaian (6).jpeg',
-                            'price'    => 225000,
+                            'status' => 'Pre-Order',
+                            'image' => 'images/Pakaian (6).jpeg',
+                            'price' => 225000,
                             'swatches' => [
-                                ['label' => 'Hijau Zamrud',  'hex' => '#10B981', 'image' => 'images/Pakaian (6).jpeg'],
-                                ['label' => 'Merah Ruby',    'hex' => '#E11D48', 'image' => 'images/Pakaian (6)-maroon.jpg'],
+                                ['label' => 'Hijau Zamrud', 'hex' => '#10B981', 'image' => 'images/Pakaian (6).jpeg'],
+                                ['label' => 'Merah Ruby', 'hex' => '#E11D48', 'image' => 'images/Pakaian (6)-maroon.jpg'],
                                 ['label' => 'Biru Sapphire', 'hex' => '#2563EB', 'image' => 'images/Pakaian (6)-biru.jpg'],
                             ],
                         ],
                         [
-                            'id'       => 'sprei-floral-kuning',
-                            'name'     => 'Sprei Floral Kuning Custom',
+                            'id' => 'sprei-floral-kuning',
+                            'name' => 'Sprei Floral Kuning Custom',
                             'category' => 'Sprei',
-                            'status'   => 'Pre-Order',
-                            'image'    => $spreiImage,
-                            'price'    => 195000,
+                            'status' => 'Pre-Order',
+                            'image' => $spreiImage,
+                            'price' => 195000,
                             'swatches' => [
                                 ['label' => 'Kuning Floral', 'hex' => '#FACC15', 'image' => $spreiImage],
-                                ['label' => 'Mint Cerah',    'hex' => '#2DD4BF', 'image' => 'images/Sprei-mint.jpg'],
-                                ['label' => 'Coral Cerah',   'hex' => '#FB7185', 'image' => 'images/Sprei-coral.jpg'],
-                                ['label' => 'Sky Blue',      'hex' => '#38BDF8', 'image' => 'images/Sprei-biru.jpg'],
+                                ['label' => 'Mint Cerah', 'hex' => '#2DD4BF', 'image' => 'images/Sprei-mint.jpg'],
+                                ['label' => 'Coral Cerah', 'hex' => '#FB7185', 'image' => 'images/Sprei-coral.jpg'],
+                                ['label' => 'Sky Blue', 'hex' => '#38BDF8', 'image' => 'images/Sprei-biru.jpg'],
                             ],
                         ],
                     ];
@@ -178,48 +181,30 @@
                     @foreach ($catalogItems as $prod)
                         @php
                             $rawPrice = (int) $prod['price'];
-                            $cat      = $prod['category'];
-                            $imgUrl   = asset($prod['image']);
-                            $firstSw  = $prod['swatches'][0];
+                            $cat = $prod['category'];
+                            $imgUrl = asset($prod['image']);
+                            $firstSw = $prod['swatches'][0];
                         @endphp
-                        <article
-                            class="product-card catalog-item"
-                            data-id="{{ $prod['id'] }}"
-                            data-name="{{ $prod['name'] }}"
-                            data-price="{{ $rawPrice }}"
-                            data-category="{{ $cat }}"
-                            data-selected-color="{{ $firstSw['label'] }}"
-                            data-base-img="{{ $imgUrl }}"
-                        >
+                        <article class="product-card catalog-item" data-id="{{ $prod['id'] }}" data-name="{{ $prod['name'] }}"
+                            data-price="{{ $rawPrice }}" data-category="{{ $cat }}"
+                            data-selected-color="{{ $firstSw['label'] }}" data-base-img="{{ $imgUrl }}">
                             <div class="product-card__media">
                                 <span class="product-status-badge is-po">Pre-Order</span>
 
-                                <button
-                                    type="button"
-                                    class="product-card__fav"
-                                    data-fav-id="{{ $prod['id'] }}"
+                                <button type="button" class="product-card__fav" data-fav-id="{{ $prod['id'] }}"
                                     onclick="toggleFavorite(this, '{{ $prod['id'] }}')"
-                                    aria-label="Simpan {{ $prod['name'] }} ke favorit"
-                                >
+                                    aria-label="Simpan {{ $prod['name'] }} ke favorit">
                                     <x-icon name="heart" :size="18" :stroke="1.7" />
                                 </button>
 
-                                <img
-                                    src="{{ $imgUrl }}"
-                                    alt="{{ $prod['name'] }}"
-                                    class="product-card__img"
-                                    loading="lazy"
+                                <img src="{{ $imgUrl }}" alt="{{ $prod['name'] }}" class="product-card__img" loading="lazy"
                                     onclick="openOrderModal('{{ addslashes($prod['name']) }} (' + this.closest('.product-card').dataset.selectedColor + ')', {{ $rawPrice }}, this.src)"
-                                    title="Klik untuk memesan"
-                                    onerror="this.onerror=null; this.src='{{ $imgUrl }}';"
-                                >
+                                    title="Klik untuk memesan" onerror="this.onerror=null; this.src='{{ $imgUrl }}';">
                             </div>
 
                             <div class="product-card__body">
-                                <h3
-                                    class="product-card__title"
-                                    onclick="openOrderModal('{{ addslashes($prod['name']) }} (' + this.closest('.product-card').dataset.selectedColor + ')', {{ $rawPrice }}, this.closest('.product-card').querySelector('.product-card__img').src)"
-                                >
+                                <h3 class="product-card__title"
+                                    onclick="openOrderModal('{{ addslashes($prod['name']) }} (' + this.closest('.product-card').dataset.selectedColor + ')', {{ $rawPrice }}, this.closest('.product-card').querySelector('.product-card__img').src)">
                                     {{ $prod['name'] }}
                                 </h3>
                                 <p class="product-card__price">Rp {{ number_format($rawPrice, 0, ',', '.') }}</p>
@@ -230,15 +215,10 @@
 
                                 <div class="product-swatches" role="group" aria-label="Pilih warna {{ $prod['name'] }}">
                                     @foreach ($prod['swatches'] as $idx => $sw)
-                                        <button
-                                            type="button"
-                                            class="swatch-dot {{ $idx === 0 ? 'is-active' : '' }}"
-                                            style="--dot-color: {{ $sw['hex'] }};"
-                                            title="{{ $sw['label'] }}"
-                                            aria-label="Warna {{ $sw['label'] }}"
-                                            data-img="{{ asset($sw['image']) }}"
-                                            onclick="changeGarmentImage(this, '{{ $sw['label'] }}')"
-                                        ></button>
+                                        <button type="button" class="swatch-dot {{ $idx === 0 ? 'is-active' : '' }}"
+                                            style="--dot-color: {{ $sw['hex'] }};" title="{{ $sw['label'] }}"
+                                            aria-label="Warna {{ $sw['label'] }}" data-img="{{ asset($sw['image']) }}"
+                                            onclick="changeGarmentImage(this, '{{ $sw['label'] }}')"></button>
                                     @endforeach
                                 </div>
                             </div>
@@ -289,7 +269,8 @@
                         <p class="eyebrow">Cerita Pelanggan</p>
                         <h2 class="shop__title">Dipercaya untuk Momen Terbaik Anda</h2>
                     </div>
-                    <a href="https://wa.me/{{ config('emely.whatsapp', '6281234567890') }}?text={{ urlencode('Halo Emely Fashion, saya ingin konsultasi pesanan custom.') }}" target="_blank" rel="noopener" class="view-all-link">
+                    <a href="https://wa.me/{{ config('emely.whatsapp', '6281234567890') }}?text={{ urlencode('Halo Emely Fashion, saya ingin konsultasi pesanan custom.') }}"
+                        target="_blank" rel="noopener" class="view-all-link">
                         Konsultasi Sekarang &rarr;
                     </a>
                 </div>
@@ -297,7 +278,8 @@
                 <div class="testimonials-grid">
                     <article class="testi-card">
                         <div class="testi-stars" aria-label="5 bintang">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                        <p class="testi-quote">“Jahitannya super rapi, jatuhnya pas banget di badan sesuai ukuran yang saya request. Warna aslinya juga kalem dan mewah.”</p>
+                        <p class="testi-quote">“Jahitannya super rapi, jatuhnya pas banget di badan sesuai ukuran yang saya
+                            request. Warna aslinya juga kalem dan mewah.”</p>
                         <div class="testi-author">
                             <span class="testi-avatar">NP</span>
                             <div>
@@ -309,7 +291,8 @@
 
                     <article class="testi-card">
                         <div class="testi-stars" aria-label="5 bintang">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                        <p class="testi-quote">“Pesan sprei custom ukuran kasur tinggi 30 cm, hasilnya pas dan tidak mudah lepas. Bahannya adem dipakai tidur semalaman.”</p>
+                        <p class="testi-quote">“Pesan sprei custom ukuran kasur tinggi 30 cm, hasilnya pas dan tidak mudah
+                            lepas. Bahannya adem dipakai tidur semalaman.”</p>
                         <div class="testi-author">
                             <span class="testi-avatar">SR</span>
                             <div>
@@ -321,7 +304,8 @@
 
                     <article class="testi-card">
                         <div class="testi-stars" aria-label="5 bintang">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                        <p class="testi-quote">“Adminnya ramah banget bantu pilihin warna yang cocok. Proses pengerjaan cepat dan packing aman sampai tujuan.”</p>
+                        <p class="testi-quote">“Adminnya ramah banget bantu pilihin warna yang cocok. Proses pengerjaan
+                            cepat dan packing aman sampai tujuan.”</p>
                         <div class="testi-author">
                             <span class="testi-avatar">DA</span>
                             <div>
@@ -343,25 +327,30 @@
                     <div class="faq-intro">
                         <p class="eyebrow">Tanya Jawab</p>
                         <h2 class="shop__title">Pertanyaan yang Sering Diajukan</h2>
-                        <p class="muted" style="margin-top:10px;">Masih ragu atau ingin konsultasi ukuran? Langsung chat admin via WhatsApp.</p>
+                        <p class="muted" style="margin-top:10px;">Masih ragu atau ingin konsultasi ukuran? Langsung chat
+                            admin via WhatsApp.</p>
                     </div>
 
                     <div class="faq-list">
                         <details class="faq-item" open>
                             <summary>Apakah semua produk Ready Stock atau Pre-Order?</summary>
-                            <p>Seluruh produk Emely Fashion dibuat dengan sistem <strong>Pre-Order (Made-to-Order)</strong> agar ukuran, panjang, dan warna bisa disesuaikan dengan keinginan Anda.</p>
+                            <p>Seluruh produk Emely Fashion dibuat dengan sistem <strong>Pre-Order (Made-to-Order)</strong>
+                                agar ukuran, panjang, dan warna bisa disesuaikan dengan keinginan Anda.</p>
                         </details>
                         <details class="faq-item">
                             <summary>Berapa lama estimasi pengerjaannya?</summary>
-                            <p>Rata-rata pengerjaan memakan waktu <strong>3–7 hari kerja</strong> tergantung tingkat kerumitan model dan antrean produksi.</p>
+                            <p>Rata-rata pengerjaan memakan waktu <strong>3–7 hari kerja</strong> tergantung tingkat
+                                kerumitan model dan antrean produksi.</p>
                         </details>
                         <details class="faq-item">
                             <summary>Apakah bisa request ukuran sendiri atau tinggi kasur sprei?</summary>
-                            <p>Sangat bisa. Cukup pilih opsi <strong>Custom Ukuran</strong> di form pemesanan dan tuliskan detail ukuran badan atau tinggi kasur di kolom catatan.</p>
+                            <p>Sangat bisa. Cukup pilih opsi <strong>Custom Ukuran</strong> di form pemesanan dan tuliskan
+                                detail ukuran badan atau tinggi kasur di kolom catatan.</p>
                         </details>
                         <details class="faq-item">
                             <summary>Bagaimana sistem pembayarannya?</summary>
-                            <p>Setelah detail pesanan dikonfirmasi di WhatsApp, Anda dapat melakukan pembayaran DP atau lunas sesuai kesepakatan, dan kami kirimkan foto hasil jadi sebelum pengiriman.</p>
+                            <p>Setelah detail pesanan dikonfirmasi di WhatsApp, Anda dapat melakukan pembayaran DP atau
+                                lunas sesuai kesepakatan, dan kami kirimkan foto hasil jadi sebelum pengiriman.</p>
                         </details>
                     </div>
                 </div>
@@ -375,19 +364,15 @@
 
     <!-- Tombol Aksi Melayang: Daftar Favorit + WhatsApp -->
     <div class="floating-actions">
-        <button type="button" class="fav-float" onclick="openFavoritesModal()" aria-label="Lihat daftar favorit" title="Produk Favorit">
+        <button type="button" class="fav-float" onclick="openFavoritesModal()" aria-label="Lihat daftar favorit"
+            title="Produk Favorit">
             <x-icon name="heart" :size="20" :stroke="1.9" />
             <span class="fav-float__count" id="favCountBadge">0</span>
         </button>
 
-        <a
-            href="https://wa.me/{{ config('emely.whatsapp', '6281234567890') }}?text={{ urlencode('Halo Emely Fashion, saya ingin tanya produk / custom order.') }}"
-            target="_blank"
-            rel="noopener"
-            class="wa-float-inline"
-            aria-label="Chat WhatsApp Emely Fashion"
-            title="Chat WhatsApp"
-        >
+        <a href="https://wa.me/{{ config('emely.whatsapp', '6281234567890') }}?text={{ urlencode('Halo Emely Fashion, saya ingin tanya produk / custom order.') }}"
+            target="_blank" rel="noopener" class="wa-float-inline" aria-label="Chat WhatsApp Emely Fashion"
+            title="Chat WhatsApp">
             <x-icon name="wa" :size="22" :stroke="1.9" />
             <span class="wa-float__text">Chat WA</span>
         </a>
@@ -397,7 +382,8 @@
     <div class="order-modal" id="favModal" aria-hidden="true">
         <div class="order-modal__backdrop" onclick="closeFavoritesModal()"></div>
         <div class="order-modal__box" role="dialog" aria-modal="true" aria-labelledby="favModalTitle">
-            <button type="button" class="order-modal__close" onclick="closeFavoritesModal()" aria-label="Tutup">&times;</button>
+            <button type="button" class="order-modal__close" onclick="closeFavoritesModal()"
+                aria-label="Tutup">&times;</button>
             <p class="eyebrow" style="margin-bottom:4px;">Tersimpan</p>
             <h3 id="favModalTitle" style="margin-bottom:16px;">Produk Favorit Anda</h3>
             <div class="fav-list" id="favListContainer"></div>
@@ -424,7 +410,8 @@
                     <label>
                         <span class="label-with-action">
                             Ukuran / Varian
-                            <button type="button" class="size-guide-toggle" onclick="toggleSizeGuide()">Panduan Ukuran</button>
+                            <button type="button" class="size-guide-toggle" onclick="toggleSizeGuide()">Panduan
+                                Ukuran</button>
                         </span>
                         <select id="orderSize" required>
                             <option value="S">S</option>
@@ -453,13 +440,30 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr><td>S</td><td>92 cm</td><td>65–110 cm</td></tr>
-                            <tr><td>M</td><td>98 cm</td><td>67–115 cm</td></tr>
-                            <tr><td>L</td><td>104 cm</td><td>70–120 cm</td></tr>
-                            <tr><td>XL</td><td>110 cm</td><td>72–125 cm</td></tr>
+                            <tr>
+                                <td>S</td>
+                                <td>92 cm</td>
+                                <td>65–110 cm</td>
+                            </tr>
+                            <tr>
+                                <td>M</td>
+                                <td>98 cm</td>
+                                <td>67–115 cm</td>
+                            </tr>
+                            <tr>
+                                <td>L</td>
+                                <td>104 cm</td>
+                                <td>70–120 cm</td>
+                            </tr>
+                            <tr>
+                                <td>XL</td>
+                                <td>110 cm</td>
+                                <td>72–125 cm</td>
+                            </tr>
                         </tbody>
                     </table>
-                    <p class="size-note"><strong>Sprei:</strong> Tinggi standar 20–25 cm (bisa request tinggi khusus di catatan).</p>
+                    <p class="size-note"><strong>Sprei:</strong> Tinggi standar 20–25 cm (bisa request tinggi khusus di
+                        catatan).</p>
                 </div>
 
                 <label>Nama Lengkap
@@ -471,7 +475,8 @@
                 </label>
 
                 <label>Alamat Pengiriman
-                    <textarea id="orderAddress" rows="2" placeholder="Jalan, Kelurahan, Kecamatan, Kota" required></textarea>
+                    <textarea id="orderAddress" rows="2" placeholder="Jalan, Kelurahan, Kecamatan, Kota"
+                        required></textarea>
                 </label>
 
                 <label>Catatan Tambahan (Opsional)
@@ -515,9 +520,9 @@
             const colorTextEl = card.querySelector('.selected-color-name');
             if (colorTextEl) colorTextEl.textContent = colorLabel;
 
-            const imgEl   = card.querySelector('.product-card__img');
+            const imgEl = card.querySelector('.product-card__img');
             const baseSrc = card.dataset.baseImg;
-            const newSrc  = btn.dataset.img;
+            const newSrc = btn.dataset.img;
 
             if (!imgEl || !newSrc || imgEl.src === newSrc) return;
 
@@ -582,21 +587,21 @@
                 const itemsHtml = favs.map((id) => {
                     const card = document.querySelector(`.product-card[data-id="${id}"]`);
                     if (!card) return '';
-                    const name  = card.dataset.name || 'Produk';
+                    const name = card.dataset.name || 'Produk';
                     const price = parseInt(card.dataset.price || '0', 10);
                     const color = card.dataset.selectedColor || '';
-                    const img   = card.querySelector('.product-card__img')?.src || card.dataset.baseImg;
+                    const img = card.querySelector('.product-card__img')?.src || card.dataset.baseImg;
                     const escaped = name.replace(/'/g, "\\'");
                     return `
-                        <div class="fav-item">
-                            <img src="${img}" alt="${name}">
-                            <div class="fav-item__info">
-                                <strong>${name}</strong>
-                                <span>${formatRupiah(price)} &bull; ${color}</span>
+                            <div class="fav-item">
+                                <img src="${img}" alt="${name}">
+                                <div class="fav-item__info">
+                                    <strong>${name}</strong>
+                                    <span>${formatRupiah(price)} &bull; ${color}</span>
+                                </div>
+                                <button type="button" class="btn btn--dark btn--sm" onclick="closeFavoritesModal(); openOrderModal('${escaped} (${color})', ${price}, '${img}')">Pesan</button>
                             </div>
-                            <button type="button" class="btn btn--dark btn--sm" onclick="closeFavoritesModal(); openOrderModal('${escaped} (${color})', ${price}, '${img}')">Pesan</button>
-                        </div>
-                    `;
+                        `;
                 }).join('');
                 container.innerHTML = itemsHtml || '<p class="muted" style="text-align:center; padding:18px 0;">Daftar favorit kosong.</p>';
             }
@@ -647,13 +652,13 @@
 
         function sendOrderToWA(event) {
             event.preventDefault();
-            const size    = document.getElementById('orderSize').value;
-            const qty     = Math.max(1, parseInt(document.getElementById('orderQty').value || '1', 10));
-            const name    = document.getElementById('orderName').value.trim();
-            const phone   = document.getElementById('orderPhone').value.trim();
+            const size = document.getElementById('orderSize').value;
+            const qty = Math.max(1, parseInt(document.getElementById('orderQty').value || '1', 10));
+            const name = document.getElementById('orderName').value.trim();
+            const phone = document.getElementById('orderPhone').value.trim();
             const address = document.getElementById('orderAddress').value.trim();
-            const note    = document.getElementById('orderNote').value.trim();
-            const total   = formatRupiah(selectedProduct.price * qty);
+            const note = document.getElementById('orderNote').value.trim();
+            const total = formatRupiah(selectedProduct.price * qty);
 
             const message = [
                 'Halo *Emely Fashion*, saya ingin memesan (Pre-Order):',
@@ -709,7 +714,7 @@
 
         // 6. Tombol Geser Kiri / Kanan + auto disabled
         function updateCatalogArrows() {
-            const slider  = document.getElementById('catalogSlider');
+            const slider = document.getElementById('catalogSlider');
             const prevBtn = document.getElementById('catalogPrevBtn');
             const nextBtn = document.getElementById('catalogNextBtn');
             if (!slider || !prevBtn || !nextBtn) return;
@@ -752,10 +757,10 @@
         // 8. Scroll Spy Navbar & Smooth Scroll klik link
         const navLinks = document.querySelectorAll('.nav__link');
         const navbarEl = document.getElementById('navbar');
-        const trackedSections = ['home', 'custom-request', 'catalog', 'cara-pesan', 'testimonials', 'faq']
+        const trackedSections = ['home', 'custom-request', 'shop', 'catalog', 'palette', 'testimonials']
             .map((id) => document.getElementById(id))
             .filter(Boolean);
-
+            
         function setActiveNav(id) {
             navLinks.forEach((link) => {
                 link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);

@@ -1156,3 +1156,12 @@ html {
     .wa-float__text { display: none; }
     .wa-float-inline { padding: 13px; }
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+section[id],
+main > section[id] {
+    scroll-margin-top: 110px;
+}

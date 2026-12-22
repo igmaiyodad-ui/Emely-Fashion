@@ -1,7 +1,7 @@
 <!-- Announcement Bar -->
 <div class="topbar">
     <div class="topbar__inner">
-        <span>✨ Made-to-Order &bull; Bebas request model, motif kain, dan ukuran custom</span>
+        <span>&#10024; Made-to-Order &bull; Bebas request model, motif kain, dan ukuran custom</span>
         <a href="#custom-request" class="topbar__link">Konsultasi Gratis &rarr;</a>
     </div>
 </div>
@@ -20,7 +20,7 @@
         <nav class="nav" aria-label="Navigasi utama">
             <a href="#home" class="nav__link is-active">Home</a>
             <a href="#custom-request" class="nav__link">Custom Request</a>
-            <a href="#shop" class="nav__link">Koleksi</a>
+            <a href="#catalog" class="nav__link">Koleksi</a>
             <a href="#palette" class="nav__link">Portofolio</a>
         </nav>
 
